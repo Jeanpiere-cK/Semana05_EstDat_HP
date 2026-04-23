@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Clases/Clases.csproj" />
+  <Project Path="Notaciones_Infija/Notaciones_Infija.csproj" />
+  <Project Path="PilasSem5/PilasSem5.csproj" />
+</Solution>
